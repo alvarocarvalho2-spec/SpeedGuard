@@ -1,0 +1,5 @@
+5. Considerações sobre a reprodução
+
+A documentação do repositório tem como finalidade facilitar a montagem, a compreensão e a continuidade do projeto. Com o código comentado, o esquema elétrico e as instruções de reprodução, outras pessoas poderão montar o circuito e compreender como os componentes trabalham em conjunto.
+
+É importante que qualquer alteração realizada no circuito físico também seja atualizada no esquema elétrico e na documentação, garantindo que os arquivos correspondam à versão real do SpeedGuard.
