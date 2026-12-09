@@ -1,0 +1,23 @@
+4. Instruções para reproduzir o projeto
+
+Para reproduzir o SpeedGuard, é necessário possuir os componentes eletrônicos utilizados na montagem, o ambiente Arduino IDE e os arquivos disponibilizados no repositório.
+
+Etapas de reprodução:
+
+Separar os componentes necessários, incluindo Arduino Uno R3, dois sensores HC-SR04, display LCD 16x2 I2C, LDR, potenciômetro, botões, LEDs, buzzer, resistores, protoboard e jumpers.
+
+Consultar o esquema elétrico e realizar as conexões de acordo com a tabela de pinos.
+
+Conferir a polaridade dos componentes, a alimentação e as conexões antes de ligar o circuito.
+
+Abrir o arquivo SpeedGuard.ino na Arduino IDE.
+
+Selecionar a placa Arduino Uno e a porta correspondente.
+
+Verificar a instalação das bibliotecas necessárias pelo código-fonte.
+
+Compilar e enviar o programa para o Arduino.
+
+Ligar o circuito e verificar a inicialização, as leituras dos sensores, as informações no LCD e os sinais dos LEDs e do buzzer.
+
+Realizar os testes de funcionamento e a calibração física dos sensores antes de considerar as medições precisas.
