@@ -1,0 +1,19 @@
+1. Organização do repositório
+
+O repositório do SpeedGuard reúne os arquivos necessários para consultar, compreender e reproduzir o funcionamento do projeto. Nele devem estar disponíveis o código-fonte do Arduino, o esquema elétrico atualizado, a tabela de conexões e as instruções de montagem e utilização.
+
+A organização proposta é a seguinte:
+
+SpeedGuard/
+│
+├── codigo/
+│   └── SpeedGuard.ino
+│
+├── esquema-eletrico/
+│   └── esquema-eletrico-atualizado.png
+│
+├── documentacao/
+│   ├── tabela-de-pinos.pdf
+│   └── lista-de-materiais.pdf
+│
+└── README.md
