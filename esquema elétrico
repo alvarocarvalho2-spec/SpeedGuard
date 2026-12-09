@@ -1,0 +1,69 @@
+3. Esquema elétrico atualizado
+
+O esquema elétrico apresenta as conexões entre o Arduino Uno R3 e os componentes utilizados no SpeedGuard. Ele serve como referência para a montagem e manutenção do circuito.
+
+A tabela abaixo apresenta o mapeamento de pinos documentado para o projeto:
+
+Componente
+
+Pino do Arduino
+
+HC-SR04 1 – TRIG
+
+D8
+
+HC-SR04 1 – ECHO
+
+D7
+
+HC-SR04 2 – TRIG
+
+D10
+
+HC-SR04 2 – ECHO
+
+D11
+
+LCD – SDA
+
+A4
+
+LCD – SCL
+
+A5
+
+LDR
+
+A0
+
+Potenciômetro
+
+A1
+
+Botão CONFIG
+
+D12
+
+Botão OK
+
+D13
+
+LED verde
+
+D2
+
+LED amarelo
+
+D3
+
+LED vermelho
+
+D4
+
+Buzzer
+
+D5
+
+Alimentação dos componentes
+
+5V e GND
